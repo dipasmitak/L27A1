@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Sort And Reverse Number In Array</title>
+    </head>
+    <body>
+        <h2>Sort amd Reverse Numbers</h2>
+        <p>Original Numbers: <span id="original"></span></p>
+        <p>Sorted Numbers: <span id="sorted"></span></p>
+        <p>Reversed Numbers: <span id="reversed"></span></p>
+
+        <script>
+            // Original array of numbers
+            var numbers = [14, 8, 4, 17, 1, 13];
+
+            //Shiw original numbers
+            document.getElementById("original").innerText = numbers.join(", ");
+
+            //Sort the same array
+            numbers.sort(function(a,b) {
+                return a-b;
+            });
+            document.getElementById("sorted").innerText = numbers.join(", ");
+
+            //Reversed the same array
+            numbers.reverse();
+            document.getElementById("reversed").innerText = numbers.join(", ");
+        </script>
+    </body>
+</html>
